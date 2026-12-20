@@ -1,0 +1,16 @@
+appId: games.neonvice.desktop
+productName: Neon Vice
+extraMetadata:
+  main: desktop.cjs
+  version: 1.0.0
+files:
+  - dist/**/*
+  - desktop.cjs
+  - '!node_modules/**/*'
+directories:
+  output: release
+win:
+  target:
+    - target: dir
+      arch: [x64]
+  signAndEditExecutable: false
